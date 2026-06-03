@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "ss01";
+  }
+  /* Tabular figures everywhere numbers matter. */
+  .nums {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* ── react-grid-layout, restyled to match the design system ─────────────── */
+.react-grid-item.react-grid-placeholder {
+  background: theme("colors.accent.soft") !important;
+  border: 1px dashed theme("colors.accent.DEFAULT");
+  border-radius: 14px;
+  opacity: 1 !important;
+}
+.react-grid-item > .react-resizable-handle {
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.react-grid-item:hover > .react-resizable-handle {
+  opacity: 1;
+}
+.react-resizable-handle::after {
+  border-right-color: theme("colors.line") !important;
+  border-bottom-color: theme("colors.line") !important;
+}
+
+/* Subtle, premium scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d8d8d8 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #dcdcdc;
+  border-radius: 999px;
+}

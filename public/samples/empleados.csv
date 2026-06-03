@@ -1,0 +1,601 @@
+Número de Empleado,Nombre,Business Unit,Location,Seniority,Seniority Date,Tenure (años),Performance 2023,Performance 2024,Performance 2025
+10000,María Hernández,Tecnología,CDMX,Junior,2022-09-08,3.7,4.1,3.4,4.8
+10001,Jorge González,Recursos Humanos,CDMX,Manager,2017-12-28,8.4,4.4,4.5,3
+10002,Carlos Martínez,Operaciones,Tijuana,Semi Senior,2014-12-27,11.4,3.5,2.6,3.1
+10003,Pablo Pérez,Operaciones,Tijuana,Senior,2019-03-12,7.2,3.8,2.8,4.1
+10004,Valeria Mendoza,Operaciones,Tijuana,Manager,2015-07-16,10.9,4,2.7,4.3
+10005,Renata Mendoza,Tecnología,Monterrey,Manager,2022-09-28,3.7,3.4,3.7,4
+10006,María Cruz,Recursos Humanos,CDMX,Director,2018-04-16,8.1,2.7,4.1,3.5
+10007,Renata Hernández,Tecnología,Guadalajara,Semi Senior,2024-02-17,2.3,3.3,4.6,3.9
+10008,Valeria González,Recursos Humanos,Mérida,Manager,2017-10-24,8.6,2.8,2.8,3.6
+10009,Andrés Sánchez,Ventas,Guadalajara,Semi Senior,2019-10-01,6.7,2.9,4.8,4.3
+10010,Luis Rivera,Operaciones,Querétaro,Manager,2015-10-10,10.6,4.8,3.4,2.9
+10011,Elena Pérez,Finanzas,CDMX,Manager,2015-07-31,10.8,3.2,3.5,4.2
+10012,Ana Cruz,Marketing,Guadalajara,Director,2022-03-14,4.2,3.5,4.3,3.4
+10013,Jorge González,Recursos Humanos,CDMX,Director,2023-11-27,2.5,4.3,2.9,3.9
+10014,Jorge Ramírez,Ventas,CDMX,Director,2024-02-09,2.3,3,3.3,4.6
+10015,Sofía Torres,Finanzas,Monterrey,Director,2022-06-21,3.9,4.7,3.5,3.8
+10016,Luis Mendoza,Ventas,Mérida,Lead,2019-09-22,6.7,3.6,4.8,5
+10017,Camila Pérez,Marketing,CDMX,Lead,2016-01-08,10.4,2.6,4.4,3.3
+10018,Valeria Martínez,Ventas,Guadalajara,Manager,2021-08-07,4.8,2.8,2.7,4.7
+10019,Elena Sánchez,Marketing,CDMX,Senior,2025-01-08,1.4,2.9,3.8,3.9
+10020,Camila Rivera,Marketing,CDMX,Lead,2018-11-11,7.6,4.1,3.5,3.1
+10021,Camila Hernández,Recursos Humanos,Mérida,Lead,2015-06-20,11,3.6,3.1,3.9
+10022,Elena Flores,Marketing,CDMX,Senior,2021-08-09,4.8,3.5,3.1,4.6
+10023,Valeria Torres,Tecnología,Guadalajara,Director,2022-10-08,3.6,4,3.1,3.2
+10024,Jorge Rivera,Tecnología,Guadalajara,Semi Senior,2024-06-10,2,4.4,4.2,2.8
+10025,María Martínez,Marketing,Guadalajara,Manager,2017-06-21,8.9,3.4,3.6,4.6
+10026,Ana González,Recursos Humanos,CDMX,Semi Senior,2017-08-16,8.8,3.7,3.5,3.2
+10027,Valeria Rivera,Tecnología,Monterrey,Director,2023-09-22,2.7,3.1,3.5,3.4
+10028,Ana Mendoza,Finanzas,Monterrey,Manager,2024-02-06,2.3,3.5,3.7,3.5
+10029,Elena Martínez,Ventas,CDMX,Manager,2017-01-28,9.3,4.7,3.1,3.7
+10030,Ana Ramírez,Operaciones,Monterrey,Manager,2020-12-16,5.5,4.4,2.9,3
+10031,Elena Pérez,Finanzas,Monterrey,Senior,2023-10-30,2.6,2.7,4.8,4.2
+10032,Carlos Torres,Ventas,Mérida,Junior,2021-10-25,4.6,2.8,3.5,4.6
+10033,Ana Rivera,Operaciones,Tijuana,Director,2023-05-15,3.1,3.4,4.5,3.7
+10034,Elena Cruz,Operaciones,Monterrey,Manager,2021-03-06,5.2,4.6,3,3.9
+10035,Ana Ramírez,Tecnología,Guadalajara,Director,2017-10-09,8.6,2.6,3.9,4.3
+10036,Valeria Ramírez,Marketing,Guadalajara,Manager,2019-03-11,7.2,4,3.6,2.9
+10037,Andrés Flores,Recursos Humanos,CDMX,Junior,2018-07-06,7.9,3.1,3,2.7
+10038,Camila Flores,Recursos Humanos,Mérida,Semi Senior,2016-03-02,10.3,4.8,2.9,3.3
+10039,Andrés Martínez,Tecnología,Monterrey,Senior,2024-05-27,2,4.7,3.1,2.7
+10040,Iván Torres,Recursos Humanos,Mérida,Manager,2016-02-19,10.3,3.3,4.5,2.8
+10041,Pablo Cruz,Tecnología,CDMX,Junior,2021-02-22,5.3,3.2,4.5,4.7
+10042,Luis Pérez,Ventas,Guadalajara,Lead,2021-08-30,4.8,3.3,2.6,3.7
+10043,Jorge Hernández,Operaciones,Monterrey,Senior,2018-03-25,8.2,3.9,2.8,4.6
+10044,Sofía Ortega,Operaciones,Querétaro,Lead,2015-09-30,10.7,4.7,4.2,4.3
+10045,Pablo Pérez,Ventas,CDMX,Director,2024-07-24,1.9,3.2,3.5,3.8
+10046,Sofía Flores,Finanzas,CDMX,Lead,2016-02-28,10.3,4.2,3.6,4.8
+10047,Ana Martínez,Recursos Humanos,CDMX,Semi Senior,2014-11-14,11.6,4.3,2.7,4.2
+10048,Andrés Ramírez,Recursos Humanos,Mérida,Director,2016-05-02,10.1,4.7,3.9,3.7
+10049,Elena García,Finanzas,Monterrey,Junior,2015-08-13,10.8,3.8,4.3,4.2
+10050,Camila Torres,Ventas,Guadalajara,Junior,2017-04-23,9.1,3.9,4.3,4.4
+10051,Sofía García,Ventas,CDMX,Senior,2020-03-22,6.2,4,4.9,4.3
+10052,Mateo Torres,Operaciones,Tijuana,Director,2024-01-24,2.4,3.4,3.7,3.2
+10053,Diego García,Operaciones,Querétaro,Manager,2022-03-18,4.2,4.2,2.9,4.7
+10054,Renata Pérez,Marketing,CDMX,Junior,2024-12-01,1.5,4.3,3.4,2.9
+10055,Lucía Ortega,Tecnología,Guadalajara,Semi Senior,2017-02-22,9.3,4,4.8,3.3
+10056,Sofía Ortega,Operaciones,Monterrey,Lead,2023-04-04,3.2,3.7,4.8,2.6
+10057,Pablo Martínez,Tecnología,CDMX,Director,2021-11-08,4.6,4.4,3.6,4.1
+10058,Ana Cruz,Marketing,Guadalajara,Director,2017-04-07,9.2,4.6,3.6,3.4
+10059,Luis Hernández,Recursos Humanos,CDMX,Manager,2018-12-25,7.4,3.5,2.9,3.3
+10060,Carlos Torres,Finanzas,CDMX,Semi Senior,2025-02-09,1.3,3.8,4.7,4
+10061,Camila Mendoza,Operaciones,Monterrey,Junior,2021-05-11,5.1,2.8,3.7,3
+10062,Sofía García,Ventas,Mérida,Manager,2022-06-01,4,4.6,4,4.4
+10063,Mateo López,Finanzas,Monterrey,Junior,2021-10-29,4.6,3.5,3.8,4.8
+10064,Valeria Torres,Ventas,Mérida,Semi Senior,2018-02-02,8.3,4,2.6,3.3
+10065,Elena García,Marketing,CDMX,Director,2018-01-09,8.4,2.8,3.3,3.6
+10066,Diego Pérez,Tecnología,Monterrey,Director,2016-02-21,10.3,3.6,4.4,4.1
+10067,Jorge Ortega,Marketing,CDMX,Manager,2015-10-06,10.7,4.5,5,3
+10068,Carlos Torres,Tecnología,Monterrey,Director,2021-06-07,5,3.4,3,3.8
+10069,Jorge Ramírez,Ventas,Mérida,Lead,2023-03-06,3.2,3.2,5,4.2
+10070,Mateo Ortega,Ventas,Mérida,Lead,2018-01-10,8.4,3.3,3.2,4.2
+10071,Ana Ortega,Ventas,Tijuana,Junior,2016-09-03,9.7,4.5,3.8,4
+10072,Sofía Pérez,Operaciones,Querétaro,Lead,2022-01-15,4.4,2.6,4.9,3.5
+10073,Iván Pérez,Operaciones,Tijuana,Junior,2018-10-10,7.6,4.3,3.2,2.6
+10074,Pablo Pérez,Finanzas,Monterrey,Semi Senior,2014-03-22,12.2,3.3,3.7,4.8
+10075,Andrés Rivera,Operaciones,Tijuana,Manager,2015-07-07,10.9,2.6,3.7,4.5
+10076,Ana Mendoza,Ventas,Guadalajara,Junior,2017-03-05,9.2,3.3,3.8,2.9
+10077,Valeria Mendoza,Tecnología,Guadalajara,Lead,2020-05-12,6.1,3.1,4.5,4
+10078,Ana Ortega,Marketing,Guadalajara,Director,2015-03-09,11.2,4.2,3.1,2.9
+10079,Lucía Martínez,Recursos Humanos,CDMX,Manager,2016-09-30,9.7,2.9,3.7,2.8
+10080,Pablo Flores,Tecnología,Guadalajara,Director,2018-12-23,7.4,3.4,3.8,3.2
+10081,Camila López,Ventas,Mérida,Semi Senior,2017-04-26,9.1,2.7,4.5,3.9
+10082,Jorge Hernández,Tecnología,CDMX,Lead,2024-10-17,1.6,2.9,4.9,2.8
+10083,Elena Flores,Tecnología,Monterrey,Semi Senior,2016-11-15,9.5,3.6,4.9,4.4
+10084,Sofía Ramírez,Tecnología,Monterrey,Manager,2016-01-06,10.4,4.7,3.7,4.6
+10085,Lucía Ramírez,Ventas,Mérida,Director,2023-09-11,2.7,3.8,4.7,4.9
+10086,Diego Ortega,Operaciones,Monterrey,Junior,2014-02-18,12.3,3.6,4.1,3.9
+10087,Iván Hernández,Tecnología,Guadalajara,Junior,2018-03-20,8.2,4,4.6,2.9
+10088,María Ortega,Tecnología,Guadalajara,Junior,2014-11-21,11.5,3.1,3.6,4.6
+10089,Elena Rivera,Marketing,Guadalajara,Junior,2022-09-10,3.7,3.7,3.6,3.3
+10090,Sofía Cruz,Ventas,CDMX,Semi Senior,2021-12-10,4.5,4.9,4.2,4.5
+10091,Elena Flores,Marketing,Guadalajara,Director,2023-11-29,2.5,4.8,3.7,3.8
+10092,Jorge Sánchez,Finanzas,CDMX,Lead,2024-11-05,1.6,3.9,3.2,2.9
+10093,Jorge Hernández,Ventas,Guadalajara,Manager,2024-04-05,2.2,2.7,2.8,4.8
+10094,Jorge Torres,Operaciones,Querétaro,Senior,2024-03-06,2.2,3.1,4.4,3.1
+10095,Renata Cruz,Ventas,Guadalajara,Director,2019-05-08,7.1,3.4,4.2,2.7
+10096,María Ortega,Marketing,CDMX,Manager,2017-10-25,8.6,3.8,4,3.5
+10097,Valeria Torres,Ventas,Tijuana,Manager,2019-01-19,7.4,4.9,3.3,3
+10098,Lucía Sánchez,Tecnología,Guadalajara,Manager,2016-08-27,9.8,3,4.6,3.9
+10099,Carlos Flores,Ventas,Tijuana,Lead,2016-12-28,9.4,3.6,3.2,4.3
+10100,Sofía Hernández,Finanzas,CDMX,Junior,2015-04-04,11.2,3.1,4.2,4.2
+10101,Camila González,Recursos Humanos,CDMX,Director,2023-03-16,3.2,2.7,4.2,3.3
+10102,Jorge Rivera,Operaciones,Monterrey,Manager,2016-07-04,9.9,2.9,3.4,4.2
+10103,Andrés Pérez,Recursos Humanos,Mérida,Senior,2020-04-07,6.2,2.7,3.1,2.9
+10104,Luis Ortega,Ventas,CDMX,Junior,2019-08-22,6.8,3.6,2.7,3.3
+10105,Lucía González,Marketing,CDMX,Manager,2018-03-19,8.2,3.7,3.3,2.7
+10106,María Pérez,Marketing,Guadalajara,Manager,2019-04-02,7.2,3.9,3.3,4.8
+10107,Pablo Sánchez,Ventas,CDMX,Director,2021-06-17,5,3.2,4.5,3.3
+10108,Pablo Ramírez,Tecnología,Guadalajara,Director,2023-05-02,3.1,3.1,4.2,3.7
+10109,Mateo Torres,Operaciones,Querétaro,Director,2015-02-27,11.3,2.9,3,4.2
+10110,Valeria Pérez,Marketing,Guadalajara,Lead,2022-03-06,4.2,4.7,2.7,4.5
+10111,Camila Ramírez,Marketing,Guadalajara,Semi Senior,2018-05-13,8.1,3.1,3,4.7
+10112,Jorge Hernández,Tecnología,CDMX,Junior,2024-03-12,2.2,4.3,4.8,4.6
+10113,Carlos González,Operaciones,Monterrey,Senior,2018-10-24,7.6,2.7,2.9,4.8
+10114,Luis Martínez,Marketing,CDMX,Senior,2024-06-07,2,3.9,4.1,4
+10115,Diego Mendoza,Recursos Humanos,CDMX,Senior,2019-02-27,7.3,3.9,3.6,4.8
+10116,Carlos Pérez,Ventas,Tijuana,Manager,2016-08-05,9.8,4.7,4.3,3.9
+10117,Iván Ramírez,Ventas,Guadalajara,Manager,2021-05-02,5.1,4.6,3.6,3.4
+10118,Diego Cruz,Operaciones,Querétaro,Semi Senior,2017-04-19,9.1,4.4,3.7,3.1
+10119,Elena López,Marketing,CDMX,Senior,2018-06-02,8,2.8,4.5,3.5
+10120,Lucía Rivera,Tecnología,Monterrey,Manager,2019-01-12,7.4,4.3,2.8,2.7
+10121,Elena Martínez,Operaciones,Tijuana,Semi Senior,2016-08-25,9.8,4.1,4.5,3.8
+10122,Valeria Sánchez,Recursos Humanos,CDMX,Lead,2016-08-23,9.8,4.3,4.6,3.5
+10123,Jorge García,Ventas,Mérida,Senior,2022-12-02,3.5,3.9,3.3,3.6
+10124,Elena Ramírez,Operaciones,Monterrey,Director,2019-01-05,7.4,4.4,3.6,2.9
+10125,Camila Pérez,Ventas,Guadalajara,Junior,2024-01-20,2.4,3,4.4,3.1
+10126,Andrés López,Tecnología,CDMX,Semi Senior,2014-10-02,11.7,3.2,5,4.3
+10127,Valeria Torres,Recursos Humanos,CDMX,Semi Senior,2015-10-11,10.6,3.9,3.1,3.9
+10128,Sofía López,Ventas,Tijuana,Semi Senior,2022-12-04,3.5,4.9,3.2,2.9
+10129,Sofía Ramírez,Operaciones,Tijuana,Semi Senior,2016-07-17,9.9,3.6,5,4.7
+10130,Pablo Ramírez,Tecnología,Guadalajara,Semi Senior,2025-02-21,1.3,4.7,4.3,4.1
+10131,Mateo Ortega,Recursos Humanos,CDMX,Lead,2022-12-01,3.5,3.1,4.3,2.8
+10132,Camila Ortega,Tecnología,Monterrey,Director,2014-07-19,11.9,4.5,2.7,3.1
+10133,Diego Martínez,Tecnología,CDMX,Lead,2024-06-05,2,3.2,3.8,4.9
+10134,Andrés González,Tecnología,Guadalajara,Semi Senior,2018-07-06,7.9,4.6,2.8,4.5
+10135,Diego Ramírez,Marketing,CDMX,Lead,2018-02-15,8.3,3.8,3.2,2.8
+10136,María Cruz,Ventas,Tijuana,Manager,2022-03-27,4.2,3.7,4.3,2.7
+10137,Luis Pérez,Tecnología,Guadalajara,Junior,2024-06-02,2,2.6,4.3,3.3
+10138,Carlos González,Finanzas,CDMX,Director,2021-09-24,4.7,4.3,4.2,4.8
+10139,Lucía Cruz,Operaciones,Tijuana,Manager,2019-02-18,7.3,2.8,3.3,2.6
+10140,Elena Martínez,Recursos Humanos,CDMX,Lead,2023-10-02,2.7,2.8,4.9,4.2
+10141,Sofía Martínez,Marketing,Guadalajara,Lead,2015-05-24,11,4.6,4.4,4.6
+10142,Diego García,Marketing,CDMX,Senior,2025-02-13,1.3,3.7,4.7,4.6
+10143,Jorge Cruz,Ventas,CDMX,Lead,2020-01-11,6.4,4,3.3,2.9
+10144,Jorge Ortega,Recursos Humanos,CDMX,Lead,2024-01-03,2.4,3.5,3.9,4.7
+10145,Jorge Flores,Recursos Humanos,CDMX,Semi Senior,2018-05-19,8,3,2.6,3.1
+10146,Pablo Pérez,Marketing,CDMX,Manager,2019-02-15,7.3,4.1,4.6,3.3
+10147,Valeria López,Recursos Humanos,CDMX,Semi Senior,2014-07-13,11.9,3,3.4,3
+10148,Valeria Cruz,Ventas,Guadalajara,Director,2019-01-23,7.4,4.3,3.7,3.7
+10149,María Ortega,Tecnología,Monterrey,Manager,2019-10-07,6.7,4.3,2.8,4.9
+10150,Diego Martínez,Operaciones,Querétaro,Manager,2015-11-24,10.5,3.7,4.2,4
+10151,Sofía Sánchez,Operaciones,Monterrey,Director,2019-07-03,6.9,3.3,5,3
+10152,Camila Ortega,Tecnología,Monterrey,Manager,2022-08-24,3.8,4,3.3,4.6
+10153,Ana Cruz,Recursos Humanos,CDMX,Director,2014-01-16,12.4,4.3,3.1,4.6
+10154,Valeria Pérez,Tecnología,CDMX,Manager,2021-09-02,4.7,2.8,5,5
+10155,Luis Martínez,Marketing,Guadalajara,Semi Senior,2020-02-01,6.3,3,2.8,4.9
+10156,Carlos Pérez,Marketing,Guadalajara,Senior,2016-08-09,9.8,4.7,3.6,4.9
+10157,Luis Ortega,Finanzas,CDMX,Junior,2019-11-18,6.5,2.7,3.5,3.2
+10158,Elena López,Tecnología,Monterrey,Lead,2017-12-02,8.5,3.6,3.4,4.4
+10159,Mateo González,Finanzas,Monterrey,Manager,2017-05-15,9.1,4,3.8,3.6
+10160,Renata Sánchez,Recursos Humanos,Mérida,Director,2022-04-24,4.1,3.6,4.7,4.1
+10161,Camila Cruz,Operaciones,Querétaro,Semi Senior,2018-04-30,8.1,3.5,2.8,2.6
+10162,Diego Flores,Ventas,Mérida,Senior,2019-08-15,6.8,4.6,3.1,4.4
+10163,Mateo Pérez,Finanzas,CDMX,Junior,2016-07-08,9.9,4.3,3.7,4.3
+10164,Ana Torres,Tecnología,CDMX,Senior,2016-08-30,9.8,4.5,3.1,4.5
+10165,Valeria Mendoza,Tecnología,Guadalajara,Lead,2020-06-11,6,3.5,4.5,4.2
+10166,Luis López,Marketing,CDMX,Junior,2014-03-25,12.2,3.1,2.8,2.8
+10167,Andrés Flores,Tecnología,CDMX,Senior,2022-08-03,3.8,3.4,3.1,4.7
+10168,María Pérez,Finanzas,Monterrey,Director,2014-12-01,11.5,4,3,4.3
+10169,Mateo Sánchez,Marketing,Guadalajara,Semi Senior,2023-12-02,2.5,4.1,3.1,3.5
+10170,Diego Martínez,Tecnología,Guadalajara,Junior,2021-11-01,4.6,4.9,4.7,3.8
+10171,Renata Hernández,Operaciones,Tijuana,Junior,2024-01-30,2.3,2.7,2.8,4.4
+10172,Jorge Rivera,Tecnología,Guadalajara,Semi Senior,2023-01-11,3.4,3.1,4,4.2
+10173,María Torres,Operaciones,Tijuana,Director,2014-07-13,11.9,3.9,4.2,3.2
+10174,Jorge Rivera,Operaciones,Querétaro,Senior,2022-10-02,3.7,4,4.7,4.3
+10175,María González,Tecnología,CDMX,Senior,2019-09-26,6.7,4,3.7,3.6
+10176,Carlos Hernández,Operaciones,Querétaro,Director,2014-05-15,12.1,2.9,4.3,3.8
+10177,Diego Cruz,Marketing,CDMX,Lead,2023-10-21,2.6,4.7,4,3.7
+10178,Renata Torres,Operaciones,Tijuana,Junior,2018-05-04,8.1,3.3,2.8,4.5
+10179,Carlos Martínez,Tecnología,Guadalajara,Lead,2020-11-23,5.5,3.9,2.8,2.8
+10180,Jorge García,Ventas,Mérida,Semi Senior,2015-01-22,11.4,4.4,4.1,3
+10181,Carlos Ortega,Ventas,Guadalajara,Senior,2023-04-28,3.1,4.1,3.5,3
+10182,Iván Rivera,Ventas,Guadalajara,Lead,2015-03-31,11.2,3.5,3.6,3.5
+10183,Ana Flores,Ventas,Mérida,Junior,2020-03-07,6.2,4.3,2.9,3.1
+10184,Camila Cruz,Recursos Humanos,Mérida,Semi Senior,2016-09-25,9.7,4,3.5,3.3
+10185,Lucía González,Finanzas,CDMX,Junior,2024-07-12,1.9,3.6,3.6,3.5
+10186,Valeria Pérez,Marketing,Guadalajara,Director,2017-10-02,8.7,4.5,4.1,4.7
+10187,Luis López,Operaciones,Monterrey,Lead,2016-06-07,10,3.3,4.4,3.7
+10188,Ana Cruz,Marketing,Guadalajara,Junior,2014-11-07,11.6,4.4,4.1,4.4
+10189,Andrés Mendoza,Tecnología,Guadalajara,Manager,2016-09-18,9.7,3.1,4.7,4.6
+10190,Ana Mendoza,Operaciones,Tijuana,Senior,2021-04-12,5.1,4.1,4.8,3.3
+10191,Elena García,Tecnología,Monterrey,Semi Senior,2020-12-19,5.5,3.2,2.9,4
+10192,Luis Torres,Ventas,Mérida,Director,2024-06-24,1.9,3.1,3.8,3
+10193,Andrés Sánchez,Ventas,Mérida,Semi Senior,2020-10-23,5.6,3.7,4.6,4.6
+10194,Sofía Cruz,Finanzas,CDMX,Semi Senior,2014-08-27,11.8,3.2,2.7,4
+10195,Carlos Torres,Tecnología,CDMX,Semi Senior,2018-06-12,8,4.5,5,3.3
+10196,Mateo Rivera,Finanzas,CDMX,Junior,2022-03-07,4.2,5,3.3,3.6
+10197,Lucía González,Marketing,Guadalajara,Senior,2024-07-25,1.9,3.4,3.3,4.4
+10198,Jorge Rivera,Operaciones,Querétaro,Semi Senior,2015-01-27,11.3,3.9,2.6,3.1
+10199,Sofía Torres,Finanzas,CDMX,Director,2014-10-29,11.6,4.2,4.3,4.6
+10200,Valeria Ortega,Marketing,CDMX,Senior,2018-12-21,7.4,4.3,4.3,4.8
+10201,Sofía Rivera,Marketing,Guadalajara,Director,2018-08-23,7.8,3.7,4.8,3
+10202,Carlos Flores,Recursos Humanos,Mérida,Junior,2016-01-25,10.4,4.2,2.8,4.2
+10203,Renata Pérez,Finanzas,Monterrey,Senior,2024-06-02,2,4.6,3.2,3.1
+10204,Diego Sánchez,Finanzas,CDMX,Director,2022-11-01,3.6,3.9,3.6,3.6
+10205,María Martínez,Tecnología,Guadalajara,Lead,2016-09-25,9.7,3.6,4.7,3.3
+10206,Elena López,Ventas,Mérida,Lead,2020-03-27,6.2,3.3,4.8,3.5
+10207,Pablo López,Finanzas,CDMX,Semi Senior,2024-12-10,1.5,4.5,3.5,4.9
+10208,Pablo García,Tecnología,Guadalajara,Semi Senior,2014-04-01,12.2,3.6,4,3.3
+10209,Pablo Ortega,Operaciones,Querétaro,Director,2015-04-14,11.1,4.5,3.3,5
+10210,Andrés Hernández,Ventas,Guadalajara,Director,2020-09-29,5.7,3.7,4.5,3.3
+10211,Pablo González,Finanzas,CDMX,Senior,2015-06-10,11,3.3,3.3,3
+10212,Sofía Cruz,Operaciones,Monterrey,Manager,2015-11-15,10.5,4,4.7,3.4
+10213,Sofía Pérez,Recursos Humanos,Mérida,Manager,2024-06-04,2,4,2.7,4
+10214,Mateo González,Operaciones,Monterrey,Semi Senior,2016-04-20,10.1,3.6,3,4.6
+10215,Valeria García,Operaciones,Querétaro,Semi Senior,2018-01-18,8.4,3.1,2.8,3.1
+10216,Camila Ortega,Recursos Humanos,CDMX,Junior,2017-06-23,8.9,4.7,4.2,4.7
+10217,Renata Mendoza,Tecnología,Monterrey,Junior,2016-01-10,10.4,5,4,2.9
+10218,Valeria Rivera,Marketing,Guadalajara,Junior,2014-03-20,12.2,4.3,2.9,2.6
+10219,Valeria Rivera,Operaciones,Monterrey,Lead,2015-12-10,10.5,2.8,3.1,3.6
+10220,Pablo García,Marketing,CDMX,Manager,2016-01-28,10.3,4.1,2.9,4.3
+10221,Diego Mendoza,Ventas,Guadalajara,Manager,2023-02-23,3.3,3.6,4.9,4
+10222,Diego Sánchez,Tecnología,Monterrey,Lead,2020-12-31,5.4,2.9,2.7,3.6
+10223,Jorge Flores,Operaciones,Tijuana,Senior,2015-10-14,10.6,5,4.5,3.5
+10224,Iván Ortega,Marketing,CDMX,Lead,2024-10-19,1.6,4,3.5,3.6
+10225,Andrés López,Tecnología,Guadalajara,Junior,2022-02-09,4.3,4.7,3.5,5
+10226,Luis Hernández,Operaciones,Monterrey,Semi Senior,2015-06-19,11,3.7,4.9,4.8
+10227,Elena Mendoza,Finanzas,CDMX,Junior,2015-09-26,10.7,2.8,4.3,3.3
+10228,Jorge Martínez,Ventas,Guadalajara,Lead,2024-09-02,1.7,3.6,3,3.9
+10229,Renata Torres,Ventas,Mérida,Junior,2017-01-26,9.3,4.6,4.7,4
+10230,Sofía Torres,Ventas,Guadalajara,Lead,2016-07-01,9.9,3.1,3.4,4.8
+10231,Jorge Pérez,Ventas,Mérida,Manager,2015-04-18,11.1,4.7,4.1,3.7
+10232,Jorge Mendoza,Finanzas,CDMX,Semi Senior,2024-10-08,1.6,3.5,4.3,4.8
+10233,Camila Pérez,Tecnología,CDMX,Senior,2015-04-04,11.2,4.2,4.6,4.9
+10234,Renata González,Recursos Humanos,Mérida,Semi Senior,2018-12-30,7.4,4.3,3.5,4.3
+10235,Jorge Ramírez,Operaciones,Monterrey,Lead,2015-07-20,10.9,4,5,4.1
+10236,Carlos Cruz,Ventas,Mérida,Semi Senior,2018-06-28,7.9,4.4,4,3.4
+10237,Lucía Martínez,Finanzas,CDMX,Senior,2014-11-28,11.5,4.3,5,3.5
+10238,Ana Ramírez,Marketing,Guadalajara,Lead,2019-07-16,6.9,3.5,2.8,2.6
+10239,Carlos Ramírez,Ventas,Tijuana,Semi Senior,2020-08-18,5.8,4.7,3.7,3.2
+10240,Elena González,Tecnología,Monterrey,Junior,2024-11-06,1.6,3.7,2.8,4.3
+10241,Mateo González,Ventas,Mérida,Senior,2017-05-26,9,4.1,3,4.1
+10242,Carlos Mendoza,Finanzas,CDMX,Junior,2014-12-13,11.5,3.5,3.6,3.7
+10243,Iván Rivera,Marketing,CDMX,Lead,2015-04-10,11.1,2.7,3.6,3.7
+10244,Andrés Pérez,Operaciones,Monterrey,Junior,2014-02-12,12.3,4.4,4.5,3.2
+10245,Lucía Mendoza,Tecnología,CDMX,Senior,2017-11-04,8.6,3.2,3,3.1
+10246,Diego Cruz,Finanzas,CDMX,Director,2015-12-07,10.5,4.1,4.1,2.7
+10247,Elena Martínez,Operaciones,Monterrey,Lead,2021-01-08,5.4,3.3,4.3,3.3
+10248,Pablo Rivera,Finanzas,Monterrey,Director,2015-12-06,10.5,2.9,2.7,3.8
+10249,Diego Ramírez,Operaciones,Monterrey,Junior,2020-04-05,6.2,2.8,4.3,3.1
+10250,Andrés López,Finanzas,CDMX,Senior,2015-10-07,10.7,3.4,3.6,4.6
+10251,Mateo Pérez,Marketing,Guadalajara,Senior,2021-11-29,4.5,5,4.8,4.3
+10252,Luis Cruz,Ventas,Guadalajara,Junior,2023-02-11,3.3,3.3,4.9,4.2
+10253,Renata Ramírez,Marketing,CDMX,Semi Senior,2018-03-30,8.2,4.2,4.8,4.8
+10254,Lucía López,Finanzas,Monterrey,Manager,2017-08-31,8.8,4.7,4.9,3.4
+10255,Lucía Torres,Marketing,CDMX,Director,2020-03-03,6.2,4.7,2.6,3.3
+10256,Carlos Sánchez,Marketing,Guadalajara,Lead,2014-01-19,12.4,4.8,4.1,3.4
+10257,Jorge Martínez,Operaciones,Tijuana,Senior,2018-05-02,8.1,4.4,2.9,4.1
+10258,Pablo Mendoza,Operaciones,Monterrey,Senior,2024-09-07,1.7,4.4,2.7,3.2
+10259,Lucía Hernández,Ventas,Tijuana,Manager,2024-10-14,1.6,3.9,4,3.9
+10260,Lucía Ramírez,Ventas,Mérida,Junior,2020-01-06,6.4,2.7,3.4,3.7
+10261,Camila Rivera,Finanzas,Monterrey,Lead,2024-09-06,1.7,4,4.5,3.9
+10262,Iván García,Marketing,CDMX,Semi Senior,2016-09-13,9.7,4.6,4.9,4.3
+10263,Renata López,Tecnología,CDMX,Junior,2021-01-29,5.3,3.7,3.1,3
+10264,Lucía Ortega,Operaciones,Tijuana,Senior,2016-01-17,10.4,3.6,3.1,4.9
+10265,Elena Hernández,Tecnología,CDMX,Junior,2024-07-22,1.9,3.2,2.8,4.6
+10266,Andrés Rivera,Marketing,Guadalajara,Director,2024-08-16,1.8,4.5,3.6,3.4
+10267,Ana Martínez,Operaciones,Monterrey,Junior,2018-05-01,8.1,4.5,3.8,4.8
+10268,Valeria López,Finanzas,Monterrey,Lead,2022-09-03,3.7,4.9,3.5,4.2
+10269,Renata García,Finanzas,Monterrey,Semi Senior,2020-11-14,5.5,3.5,2.8,4.9
+10270,Renata López,Finanzas,CDMX,Semi Senior,2020-07-21,5.9,4.9,3.1,4.6
+10271,Andrés Flores,Recursos Humanos,CDMX,Lead,2024-12-17,1.5,3.3,4.9,2.7
+10272,Elena Cruz,Ventas,CDMX,Director,2018-12-22,7.4,4.4,3.3,4.6
+10273,María Torres,Operaciones,Tijuana,Lead,2022-04-29,4.1,3.7,3,4.7
+10274,Ana Mendoza,Finanzas,CDMX,Manager,2018-08-17,7.8,4,3.8,3.4
+10275,Lucía Ramírez,Finanzas,CDMX,Junior,2017-04-26,9.1,3.4,3.5,3.4
+10276,Elena González,Recursos Humanos,Mérida,Junior,2019-09-29,6.7,4.2,3.8,3.2
+10277,Renata Ramírez,Marketing,Guadalajara,Junior,2016-10-13,9.6,4.9,3.7,3
+10278,Renata Flores,Marketing,Guadalajara,Director,2015-07-22,10.9,4.7,4.1,3.6
+10279,Luis García,Operaciones,Monterrey,Semi Senior,2016-07-21,9.9,4.3,3.9,3.2
+10280,Pablo García,Recursos Humanos,CDMX,Junior,2015-01-30,11.3,3.4,4.2,4.5
+10281,Jorge Torres,Ventas,Guadalajara,Semi Senior,2020-02-20,6.3,3.4,2.9,4.5
+10282,Carlos González,Operaciones,Querétaro,Lead,2019-03-13,7.2,3,3.9,3.2
+10283,Renata Martínez,Ventas,Tijuana,Semi Senior,2023-03-03,3.3,4.6,3.5,4.9
+10284,Sofía Cruz,Finanzas,Monterrey,Manager,2019-07-17,6.9,2.7,4.2,2.7
+10285,Jorge Mendoza,Recursos Humanos,CDMX,Manager,2017-06-03,9,3.3,4.2,3.4
+10286,Diego Flores,Operaciones,Querétaro,Junior,2022-10-05,3.7,4.3,4.4,3.6
+10287,Renata Ramírez,Marketing,Guadalajara,Semi Senior,2018-08-19,7.8,3.8,2.7,5
+10288,Pablo García,Operaciones,Monterrey,Manager,2022-07-29,3.8,3.4,2.8,3.2
+10289,Valeria Ortega,Recursos Humanos,CDMX,Lead,2016-04-28,10.1,2.6,4.1,4.9
+10290,Valeria Martínez,Finanzas,Monterrey,Semi Senior,2023-11-22,2.5,3.8,2.8,3.9
+10291,Lucía Torres,Finanzas,CDMX,Lead,2014-02-04,12.3,3.3,3.3,4.8
+10292,Mateo Cruz,Finanzas,Monterrey,Semi Senior,2025-01-04,1.4,4.7,3.2,3
+10293,Luis Hernández,Ventas,Tijuana,Senior,2019-05-06,7.1,3.1,4.6,4
+10294,Carlos Mendoza,Marketing,Guadalajara,Junior,2021-08-07,4.8,4.7,5,4.4
+10295,Mateo Torres,Finanzas,Monterrey,Senior,2016-07-03,9.9,4.4,3.5,4.1
+10296,María Flores,Tecnología,CDMX,Senior,2014-04-13,12.1,4,4.3,4.5
+10297,Luis González,Marketing,Guadalajara,Manager,2016-07-14,9.9,4.9,3,3.6
+10298,Luis Martínez,Finanzas,CDMX,Junior,2014-04-16,12.1,4.6,2.6,4.6
+10299,Mateo Hernández,Tecnología,Guadalajara,Junior,2020-08-27,5.8,3.1,3.5,3.1
+10300,Jorge Cruz,Ventas,Mérida,Lead,2019-02-16,7.3,3.1,4.8,3.7
+10301,Renata Torres,Recursos Humanos,Mérida,Lead,2021-03-27,5.2,4.3,4.7,5
+10302,Carlos García,Marketing,Guadalajara,Junior,2021-06-01,5,3.2,2.6,3.9
+10303,Valeria González,Tecnología,CDMX,Director,2015-01-30,11.3,3.1,4.3,3.2
+10304,Carlos González,Ventas,CDMX,Junior,2020-02-23,6.3,4.7,4.6,3.4
+10305,Renata Martínez,Recursos Humanos,CDMX,Lead,2020-03-08,6.2,3,2.7,2.7
+10306,Camila Torres,Marketing,CDMX,Semi Senior,2015-11-06,10.6,2.7,4.3,4
+10307,Pablo Flores,Recursos Humanos,CDMX,Director,2020-05-09,6.1,3.5,4.2,3.4
+10308,Sofía Mendoza,Operaciones,Monterrey,Director,2018-07-02,7.9,3.9,4.1,3.6
+10309,Valeria Torres,Marketing,CDMX,Senior,2019-07-20,6.9,5,4.3,2.6
+10310,Ana Rivera,Operaciones,Monterrey,Director,2018-01-01,8.4,4.1,3.4,3.3
+10311,Mateo Ramírez,Marketing,CDMX,Director,2017-08-04,8.8,4.9,4.2,4
+10312,Pablo Ramírez,Operaciones,Monterrey,Lead,2019-08-29,6.8,3.7,2.7,4.5
+10313,Diego Ortega,Operaciones,Querétaro,Director,2015-09-08,10.7,4.6,4.8,3.3
+10314,Valeria Flores,Marketing,Guadalajara,Manager,2023-12-20,2.5,2.7,3.4,3.6
+10315,Ana Hernández,Operaciones,Monterrey,Lead,2015-08-25,10.8,3.4,3.4,5
+10316,Renata López,Ventas,Guadalajara,Semi Senior,2024-10-23,1.6,4.2,5,3.4
+10317,Sofía Rivera,Operaciones,Monterrey,Senior,2015-03-20,11.2,4.3,3.8,4.2
+10318,Valeria Mendoza,Operaciones,Tijuana,Junior,2019-01-26,7.3,3,3.4,3.9
+10319,Luis Flores,Tecnología,Guadalajara,Lead,2019-02-09,7.3,3.9,4,4.7
+10320,Carlos Rivera,Finanzas,Monterrey,Semi Senior,2017-05-15,9,2.8,3.6,3.1
+10321,Camila Pérez,Recursos Humanos,Mérida,Lead,2016-05-15,10,2.8,3.1,3.4
+10322,Lucía Cruz,Tecnología,Monterrey,Director,2023-04-01,3.2,4.2,3.6,2.6
+10323,Pablo Flores,Ventas,Guadalajara,Semi Senior,2023-09-26,2.7,4,3.5,2.7
+10324,Mateo González,Operaciones,Querétaro,Manager,2016-01-01,10.4,3.9,3,4.5
+10325,Ana García,Tecnología,CDMX,Junior,2017-10-04,8.7,3,2.7,4
+10326,Pablo García,Finanzas,CDMX,Manager,2015-02-01,11.3,3.9,4.7,4.9
+10327,María Hernández,Operaciones,Querétaro,Manager,2015-04-01,11.2,2.7,3.6,3.5
+10328,Ana Cruz,Finanzas,Monterrey,Director,2020-11-16,5.5,3.8,3.2,4.9
+10329,Jorge Mendoza,Ventas,Mérida,Lead,2014-03-09,12.2,2.6,2.8,3.6
+10330,Camila Flores,Operaciones,Tijuana,Manager,2018-11-18,7.5,4.9,3.8,3.3
+10331,Luis Cruz,Marketing,Guadalajara,Senior,2021-09-28,4.7,3.8,3.1,3.2
+10332,Valeria Pérez,Recursos Humanos,CDMX,Manager,2016-07-10,9.9,2.9,3.5,4.2
+10333,Camila Hernández,Tecnología,CDMX,Semi Senior,2018-06-18,8,3.9,4.6,4.9
+10334,Luis Hernández,Ventas,Tijuana,Senior,2018-12-04,7.5,4.9,4.8,3.1
+10335,Ana Sánchez,Ventas,Tijuana,Director,2021-11-30,4.5,3.4,3.8,5
+10336,Luis Martínez,Tecnología,CDMX,Manager,2015-09-28,10.7,5,2.9,4.8
+10337,Ana Sánchez,Tecnología,CDMX,Director,2023-12-18,2.5,3.8,4.2,2.9
+10338,Carlos Torres,Marketing,Guadalajara,Senior,2020-04-22,6.1,3.9,3.7,3.7
+10339,Elena Martínez,Recursos Humanos,Mérida,Manager,2015-10-19,10.6,3.3,2.8,3.7
+10340,Mateo González,Marketing,CDMX,Semi Senior,2023-05-14,3.1,2.6,4,3.9
+10341,Andrés Torres,Marketing,CDMX,Senior,2017-04-01,9.2,3.3,4.9,3
+10342,Lucía Ortega,Marketing,CDMX,Semi Senior,2017-12-01,8.5,4,4.4,2.9
+10343,Camila Ortega,Finanzas,CDMX,Semi Senior,2024-09-03,1.7,4.5,2.9,3.3
+10344,Diego Mendoza,Recursos Humanos,Mérida,Senior,2019-08-06,6.8,4.4,3.3,4.2
+10345,Sofía Sánchez,Marketing,CDMX,Junior,2024-05-03,2.1,4.6,4.8,2.7
+10346,Camila Torres,Finanzas,Monterrey,Manager,2015-11-30,10.5,4.4,3.6,4.9
+10347,Carlos López,Operaciones,Querétaro,Manager,2023-05-30,3,3.2,3.2,2.9
+10348,Iván García,Operaciones,Tijuana,Senior,2022-03-06,4.2,3.2,3.1,4.6
+10349,Diego Rivera,Marketing,Guadalajara,Senior,2021-02-04,5.3,5,3.7,5
+10350,Valeria García,Finanzas,CDMX,Semi Senior,2024-01-29,2.3,3.1,4.9,4.1
+10351,María García,Tecnología,Guadalajara,Junior,2021-03-21,5.2,4.2,4,2.9
+10352,Mateo Torres,Recursos Humanos,CDMX,Junior,2014-07-31,11.8,4.2,4.8,4.7
+10353,Carlos Hernández,Ventas,CDMX,Senior,2020-05-27,6,2.7,4.1,3.8
+10354,Ana Pérez,Operaciones,Monterrey,Director,2019-06-25,6.9,4,3,4.4
+10355,Diego Torres,Recursos Humanos,CDMX,Semi Senior,2018-01-28,8.3,4.8,4.6,3.6
+10356,María Ramírez,Finanzas,CDMX,Director,2016-09-18,9.7,3.6,3.6,2.7
+10357,Valeria Rivera,Finanzas,CDMX,Junior,2019-06-22,6.9,4.1,3.5,4
+10358,Diego Ramírez,Marketing,Guadalajara,Senior,2020-04-29,6.1,4,4.9,4.9
+10359,Diego López,Finanzas,Monterrey,Lead,2015-09-07,10.7,2.7,4,4.2
+10360,Valeria Torres,Finanzas,Monterrey,Director,2020-04-12,6.1,3.6,3.1,4.8
+10361,Valeria Ramírez,Ventas,Guadalajara,Manager,2016-01-01,10.4,3.8,4.7,4.7
+10362,Lucía Martínez,Recursos Humanos,Mérida,Junior,2022-02-16,4.3,3.4,3.1,2.8
+10363,Lucía Mendoza,Marketing,CDMX,Director,2019-02-02,7.3,4,2.8,3.1
+10364,Mateo Sánchez,Ventas,Guadalajara,Semi Senior,2019-08-31,6.8,4.1,4.6,2.7
+10365,Renata Hernández,Recursos Humanos,Mérida,Junior,2019-08-27,6.8,4.1,2.8,2.9
+10366,Sofía González,Marketing,Guadalajara,Senior,2021-09-12,4.7,4.3,4.6,4.7
+10367,Ana Pérez,Recursos Humanos,CDMX,Semi Senior,2017-08-11,8.8,5,2.9,4.5
+10368,Carlos Sánchez,Recursos Humanos,Mérida,Lead,2023-08-31,2.8,4.2,3.4,4.4
+10369,Carlos Ortega,Operaciones,Tijuana,Junior,2016-03-13,10.2,4.5,3.4,4
+10370,Pablo López,Marketing,Guadalajara,Lead,2023-10-18,2.6,4.3,3.8,3.2
+10371,Lucía Flores,Finanzas,CDMX,Lead,2018-08-07,7.8,4.9,3.1,3.6
+10372,Lucía Mendoza,Tecnología,CDMX,Manager,2022-04-03,4.2,3.1,4.5,3.5
+10373,Ana Ramírez,Ventas,Guadalajara,Junior,2024-06-21,1.9,4.6,4.5,4.3
+10374,Pablo García,Marketing,Guadalajara,Semi Senior,2016-02-28,10.3,3.5,4,4.6
+10375,Pablo Mendoza,Tecnología,CDMX,Semi Senior,2015-12-02,10.5,3.1,3,4.1
+10376,Lucía López,Ventas,CDMX,Junior,2022-01-05,4.4,2.8,3.4,4.7
+10377,Carlos Torres,Ventas,CDMX,Junior,2018-01-09,8.4,4.9,4.6,4.2
+10378,Valeria Ortega,Operaciones,Monterrey,Senior,2021-10-17,4.6,4.1,3,4.1
+10379,Renata Martínez,Recursos Humanos,Mérida,Lead,2019-04-02,7.2,5,4.6,3.8
+10380,María Flores,Finanzas,Monterrey,Lead,2018-07-28,7.8,2.9,4.5,3.9
+10381,Valeria Hernández,Marketing,CDMX,Junior,2014-11-20,11.5,3.9,3.1,4.8
+10382,Mateo Pérez,Marketing,Guadalajara,Senior,2023-06-16,3,4,2.6,4.6
+10383,Camila González,Tecnología,Monterrey,Semi Senior,2023-11-27,2.5,4.5,5,3.9
+10384,Carlos Mendoza,Tecnología,Monterrey,Junior,2016-10-01,9.7,2.9,3.5,3
+10385,Carlos Hernández,Tecnología,CDMX,Director,2018-08-08,7.8,5,3,3.5
+10386,Elena Torres,Recursos Humanos,Mérida,Director,2020-12-26,5.4,3,3.2,3.3
+10387,Carlos Hernández,Operaciones,Monterrey,Senior,2016-07-24,9.9,2.9,2.7,4.3
+10388,Andrés López,Tecnología,Guadalajara,Senior,2014-06-02,12,3.1,3.5,4.3
+10389,Mateo Hernández,Marketing,CDMX,Manager,2024-10-26,1.6,3,4.9,2.9
+10390,Luis González,Ventas,CDMX,Lead,2021-08-17,4.8,2.7,4.1,2.6
+10391,Carlos Martínez,Ventas,CDMX,Manager,2022-04-24,4.1,3.3,2.7,3.7
+10392,Iván Torres,Finanzas,CDMX,Lead,2021-10-27,4.6,3.7,4.7,3.6
+10393,Luis Torres,Operaciones,Monterrey,Manager,2020-07-31,5.8,3.1,4.1,2.9
+10394,Luis García,Operaciones,Monterrey,Director,2016-01-20,10.4,3.6,3.2,4.2
+10395,Carlos Hernández,Recursos Humanos,Mérida,Director,2021-08-25,4.8,4.1,5,3
+10396,Diego Pérez,Ventas,Guadalajara,Manager,2014-11-01,11.6,4.8,3.7,3.8
+10397,Camila Torres,Ventas,CDMX,Manager,2024-01-31,2.3,4.9,3.8,4
+10398,Renata Ramírez,Tecnología,Monterrey,Lead,2016-05-07,10.1,4.6,4.5,2.8
+10399,Renata Flores,Marketing,CDMX,Lead,2020-04-10,6.1,3.2,4.3,4.4
+10400,Elena González,Marketing,CDMX,Manager,2024-11-03,1.6,4.9,2.7,2.9
+10401,Jorge Flores,Recursos Humanos,Mérida,Senior,2015-04-06,11.2,3.6,4.4,2.9
+10402,Carlos González,Marketing,Guadalajara,Semi Senior,2022-07-18,3.9,4.7,4.8,4
+10403,Jorge Torres,Operaciones,Querétaro,Lead,2015-12-15,10.5,3.8,4.5,2.7
+10404,Iván Mendoza,Operaciones,Querétaro,Manager,2019-09-15,6.7,3.8,4.5,3.6
+10405,Valeria Rivera,Operaciones,Monterrey,Semi Senior,2018-03-18,8.2,3.6,2.7,4.4
+10406,Valeria Torres,Recursos Humanos,CDMX,Lead,2016-01-11,10.4,4,4.5,4.3
+10407,Diego Pérez,Operaciones,Tijuana,Semi Senior,2014-03-11,12.2,4.8,4.3,3.1
+10408,Carlos Flores,Marketing,Guadalajara,Director,2021-01-31,5.3,4.5,3.9,4.7
+10409,Luis Rivera,Marketing,CDMX,Semi Senior,2019-04-22,7.1,3.5,4.1,4.7
+10410,Camila Hernández,Ventas,Tijuana,Senior,2017-06-07,9,3.2,3.2,4.9
+10411,Ana Sánchez,Ventas,Mérida,Junior,2015-04-29,11.1,2.8,3.8,4.5
+10412,Diego García,Finanzas,CDMX,Director,2022-08-23,3.8,4.5,2.6,2.7
+10413,Elena Ortega,Finanzas,CDMX,Lead,2024-11-27,1.5,3.7,3.7,2.7
+10414,Iván Ramírez,Operaciones,Querétaro,Semi Senior,2025-01-29,1.3,3,4.9,4.1
+10415,Jorge Flores,Recursos Humanos,CDMX,Senior,2020-08-30,5.8,5,2.9,3.6
+10416,Valeria Mendoza,Ventas,Guadalajara,Lead,2016-02-13,10.3,2.9,2.6,3.4
+10417,María Martínez,Tecnología,Monterrey,Junior,2019-02-15,7.3,3.1,4.3,2.8
+10418,Iván Rivera,Recursos Humanos,CDMX,Director,2021-07-20,4.9,3.7,3.4,4.7
+10419,Jorge Ramírez,Ventas,Tijuana,Junior,2016-01-22,10.4,3.7,3.9,3
+10420,Camila Ramírez,Ventas,CDMX,Semi Senior,2023-10-29,2.6,3.1,3.7,3.4
+10421,Mateo Martínez,Marketing,Guadalajara,Junior,2024-11-11,1.6,4.1,4.2,2.9
+10422,Luis Mendoza,Marketing,Guadalajara,Manager,2020-04-13,6.1,4.6,3.6,4.3
+10423,Mateo Mendoza,Tecnología,CDMX,Semi Senior,2015-06-20,11,3.2,2.7,3.4
+10424,Renata González,Recursos Humanos,CDMX,Senior,2020-01-20,6.4,2.8,3.5,4.5
+10425,Andrés Mendoza,Finanzas,Monterrey,Manager,2017-07-27,8.8,3.9,4.3,4.9
+10426,Valeria Ortega,Marketing,Guadalajara,Lead,2018-04-03,8.2,3,3.3,2.8
+10427,Luis Ortega,Operaciones,Querétaro,Semi Senior,2019-10-17,6.6,3,4.3,3.2
+10428,Mateo Torres,Recursos Humanos,Mérida,Semi Senior,2017-02-23,9.3,3.7,4.2,4.3
+10429,Camila Cruz,Recursos Humanos,Mérida,Junior,2016-06-16,10,4.4,2.7,3.8
+10430,Andrés Ortega,Operaciones,Tijuana,Director,2019-11-27,6.5,3.1,3.6,4.3
+10431,Ana Ramírez,Marketing,Guadalajara,Junior,2022-10-01,3.7,4.7,4,4.9
+10432,Carlos Mendoza,Finanzas,CDMX,Director,2018-01-29,8.3,3.1,4.4,4.3
+10433,Ana López,Ventas,Tijuana,Lead,2024-12-07,1.5,4.1,3.3,3.4
+10434,Elena Pérez,Operaciones,Querétaro,Junior,2018-03-11,8.2,4.3,5,3.9
+10435,Carlos Rivera,Tecnología,Monterrey,Semi Senior,2022-12-11,3.5,4.1,4.7,4
+10436,Lucía Hernández,Operaciones,Tijuana,Junior,2019-02-01,7.3,4.7,4.8,2.7
+10437,Andrés Ramírez,Finanzas,Monterrey,Senior,2016-01-25,10.4,2.7,4.1,2.9
+10438,Luis Mendoza,Finanzas,Monterrey,Semi Senior,2024-07-12,1.9,3,4.2,3.9
+10439,Jorge Ramírez,Operaciones,Tijuana,Lead,2015-03-02,11.3,3.1,3.7,4
+10440,Andrés Pérez,Finanzas,Monterrey,Junior,2021-07-22,4.9,3.4,4.9,2.8
+10441,Mateo Ramírez,Recursos Humanos,Mérida,Lead,2016-09-24,9.7,4.4,4.9,4.3
+10442,Ana Flores,Finanzas,Monterrey,Junior,2017-11-22,8.5,3.7,4.6,4
+10443,María Hernández,Tecnología,Monterrey,Manager,2021-05-08,5.1,4.4,3.6,3.4
+10444,Ana Ortega,Marketing,CDMX,Manager,2014-05-28,12,3,3.8,3
+10445,Pablo González,Operaciones,Monterrey,Junior,2014-08-29,11.8,3.7,5,4.6
+10446,Mateo Ramírez,Tecnología,Guadalajara,Senior,2022-07-27,3.8,4.2,2.7,4.2
+10447,Camila Ramírez,Ventas,Tijuana,Lead,2024-08-12,1.8,4.9,4.1,4.3
+10448,Andrés Rivera,Ventas,Mérida,Lead,2025-02-26,1.3,3.9,3,4
+10449,Elena Sánchez,Ventas,Guadalajara,Director,2014-09-02,11.8,3.6,4.9,3.7
+10450,Renata Ramírez,Tecnología,CDMX,Senior,2018-05-03,8.1,4.5,3.5,3.6
+10451,Camila Pérez,Finanzas,Monterrey,Manager,2024-01-16,2.4,3.7,2.8,3.5
+10452,Mateo Martínez,Recursos Humanos,CDMX,Lead,2015-08-21,10.8,4,4.8,2.8
+10453,Sofía Ortega,Operaciones,Monterrey,Lead,2019-11-26,6.5,2.9,4.8,4.7
+10454,Elena Ortega,Finanzas,Monterrey,Director,2017-12-26,8.4,4,3,3.8
+10455,Pablo Pérez,Finanzas,CDMX,Semi Senior,2018-11-22,7.5,4.5,3.8,4.5
+10456,Sofía González,Recursos Humanos,Mérida,Lead,2023-08-30,2.8,4.5,3.9,3.6
+10457,Sofía Ramírez,Tecnología,Guadalajara,Semi Senior,2024-08-22,1.8,3.6,4.8,4.6
+10458,Sofía Mendoza,Marketing,Guadalajara,Manager,2018-11-17,7.5,4,3.8,3.2
+10459,Jorge Ortega,Tecnología,Monterrey,Senior,2021-08-26,4.8,4.5,2.6,3.4
+10460,María Ortega,Finanzas,Monterrey,Manager,2019-10-20,6.6,2.9,4.5,3.3
+10461,Valeria Torres,Recursos Humanos,Mérida,Manager,2020-10-15,5.6,3.7,3.1,3.6
+10462,Lucía Ortega,Recursos Humanos,Mérida,Junior,2022-08-10,3.8,4.3,4.1,3.5
+10463,Pablo González,Recursos Humanos,CDMX,Junior,2017-05-06,9.1,4,4,3
+10464,María Flores,Recursos Humanos,Mérida,Senior,2019-07-06,6.9,3.5,2.8,3.8
+10465,Sofía Ramírez,Recursos Humanos,Mérida,Manager,2022-08-16,3.8,3.4,3.8,4
+10466,Jorge Sánchez,Operaciones,Querétaro,Junior,2020-08-29,5.8,3.1,3.9,4.2
+10467,Renata Flores,Recursos Humanos,Mérida,Senior,2016-09-17,9.7,4.3,3.6,2.9
+10468,Camila Flores,Finanzas,CDMX,Lead,2024-12-19,1.5,4.3,3.9,4.5
+10469,Sofía Cruz,Ventas,CDMX,Junior,2016-10-16,9.6,3.9,4.5,5
+10470,Valeria González,Recursos Humanos,Mérida,Junior,2014-06-26,11.9,3.9,3.4,3.9
+10471,Luis Rivera,Recursos Humanos,Mérida,Semi Senior,2023-10-14,2.6,2.6,4.6,3.4
+10472,Pablo Ortega,Ventas,Guadalajara,Director,2024-07-15,1.9,4,4.4,3.9
+10473,Mateo Ortega,Recursos Humanos,Mérida,Lead,2019-04-14,7.1,3.3,3,3.8
+10474,Renata García,Ventas,Guadalajara,Manager,2016-02-20,10.3,4.3,3.3,3.9
+10475,Luis Mendoza,Tecnología,Guadalajara,Director,2024-08-14,1.8,4.5,2.9,3.2
+10476,Diego Cruz,Operaciones,Tijuana,Manager,2016-10-21,9.6,4.6,3,3.1
+10477,Pablo García,Finanzas,Monterrey,Senior,2021-02-01,5.3,3.1,3.6,5
+10478,Mateo Hernández,Ventas,CDMX,Director,2021-11-30,4.5,4.8,4.4,3.7
+10479,Ana López,Operaciones,Tijuana,Junior,2021-10-20,4.6,3.2,3.7,5
+10480,Pablo Flores,Operaciones,Tijuana,Director,2015-04-24,11.1,3.8,3,3.1
+10481,Elena González,Recursos Humanos,CDMX,Lead,2020-05-10,6.1,3,4.5,3.8
+10482,María Sánchez,Tecnología,CDMX,Junior,2017-07-05,8.9,3.6,4,4.7
+10483,Luis Mendoza,Tecnología,Monterrey,Senior,2017-04-19,9.1,4.1,3.9,2.9
+10484,Lucía García,Finanzas,CDMX,Manager,2020-03-21,6.2,3.2,4.9,2.6
+10485,Andrés Cruz,Marketing,Guadalajara,Manager,2023-11-24,2.5,4.7,4.5,4.1
+10486,Sofía González,Recursos Humanos,Mérida,Manager,2023-03-25,3.2,4,3.1,3.1
+10487,Jorge Rivera,Operaciones,Querétaro,Lead,2020-01-27,6.3,4.5,2.6,4.7
+10488,María Cruz,Marketing,Guadalajara,Lead,2018-12-28,7.4,4.8,4.3,4.4
+10489,Elena García,Tecnología,Monterrey,Junior,2014-08-16,11.8,3.6,4.7,2.8
+10490,Sofía González,Operaciones,Tijuana,Lead,2018-03-18,8.2,2.6,4,2.9
+10491,Sofía Cruz,Operaciones,Monterrey,Senior,2019-04-05,7.2,4.6,5,3.6
+10492,Iván Hernández,Finanzas,Monterrey,Director,2024-09-21,1.7,3.7,3.2,4.4
+10493,Luis Ramírez,Recursos Humanos,Mérida,Director,2018-02-28,8.3,3.5,3.4,4.6
+10494,Iván Martínez,Marketing,CDMX,Junior,2016-07-27,9.9,4.3,3.4,5
+10495,Andrés Ramírez,Marketing,CDMX,Semi Senior,2023-02-12,3.3,4,4.7,3.6
+10496,Ana Martínez,Finanzas,Monterrey,Manager,2023-12-24,2.4,4.6,4.6,3.3
+10497,Andrés Ortega,Ventas,Tijuana,Manager,2015-03-06,11.2,3.4,4,4.2
+10498,Lucía Mendoza,Tecnología,Guadalajara,Senior,2015-09-16,10.7,3.1,4.7,2.9
+10499,Luis Rivera,Ventas,Mérida,Manager,2015-05-22,11,2.7,3.4,3.6
+10500,Camila Mendoza,Tecnología,CDMX,Manager,2015-09-22,10.7,3.4,3.1,4.8
+10501,Sofía González,Recursos Humanos,CDMX,Junior,2019-10-28,6.6,2.8,2.9,4.9
+10502,Andrés Flores,Tecnología,CDMX,Senior,2014-03-15,12.2,4.3,5,3
+10503,Luis Flores,Marketing,CDMX,Manager,2022-06-20,4,4.7,3.6,4.9
+10504,Carlos Ortega,Marketing,Guadalajara,Director,2020-11-18,5.5,3.8,2.8,2.9
+10505,Andrés Rivera,Ventas,Tijuana,Lead,2021-01-04,5.4,4.4,3.9,3.1
+10506,Camila Flores,Tecnología,CDMX,Senior,2022-11-20,3.5,4.7,3.3,3
+10507,Iván López,Tecnología,Monterrey,Semi Senior,2014-06-07,12,5,3.5,2.9
+10508,Renata Flores,Operaciones,Monterrey,Manager,2023-08-04,2.8,3,3.6,3.8
+10509,María Rivera,Tecnología,Guadalajara,Semi Senior,2020-10-11,5.6,4.4,4.4,3.1
+10510,Diego Martínez,Operaciones,Tijuana,Junior,2020-12-05,5.5,3.1,3.8,2.8
+10511,Jorge Rivera,Recursos Humanos,Mérida,Lead,2018-03-04,8.2,3.4,3.9,4.3
+10512,Carlos Cruz,Ventas,Guadalajara,Semi Senior,2017-10-09,8.6,3.2,4.8,4.1
+10513,Mateo Hernández,Finanzas,Monterrey,Lead,2014-05-13,12.1,4.9,3.6,3.9
+10514,Iván Flores,Marketing,Guadalajara,Senior,2022-03-14,4.2,3.2,3.7,3.2
+10515,Valeria González,Marketing,CDMX,Director,2020-06-28,5.9,3.6,2.7,4.5
+10516,María Sánchez,Tecnología,Guadalajara,Manager,2023-10-10,2.6,2.9,3.9,3.9
+10517,María Torres,Operaciones,Monterrey,Manager,2018-03-27,8.2,4.9,3,4.6
+10518,Pablo Mendoza,Marketing,Guadalajara,Senior,2023-05-24,3,4.8,2.9,4.3
+10519,Camila González,Marketing,CDMX,Manager,2022-12-26,3.4,2.7,4.4,4.1
+10520,Carlos Rivera,Recursos Humanos,Mérida,Lead,2023-04-23,3.1,3.8,3.9,2.6
+10521,Sofía González,Ventas,CDMX,Manager,2014-08-20,11.8,3.7,4.6,4.8
+10522,Elena Ramírez,Finanzas,Monterrey,Manager,2023-08-06,2.8,4.8,3.9,3.7
+10523,Carlos Rivera,Marketing,CDMX,Lead,2014-02-04,12.3,4.4,2.8,3.8
+10524,Carlos Cruz,Marketing,Guadalajara,Senior,2020-08-11,5.8,4.5,3.7,3
+10525,Pablo Torres,Operaciones,Tijuana,Director,2019-05-06,7.1,4.6,4.4,3.3
+10526,Ana Ramírez,Ventas,Mérida,Junior,2017-01-16,9.4,3.5,4.3,4.7
+10527,Elena Martínez,Tecnología,Monterrey,Semi Senior,2021-08-25,4.8,4.5,4.8,4.1
+10528,Diego Pérez,Tecnología,CDMX,Manager,2021-09-20,4.7,3.6,4.7,2.9
+10529,Iván Sánchez,Finanzas,Monterrey,Senior,2021-08-20,4.8,3.8,3.2,3.7
+10530,Renata Rivera,Operaciones,Monterrey,Manager,2019-09-08,6.7,4.7,4.5,4.9
+10531,Carlos Ortega,Tecnología,CDMX,Junior,2016-03-10,10.2,2.7,3,3.3
+10532,Lucía Ortega,Recursos Humanos,CDMX,Semi Senior,2016-01-07,10.4,4.8,4.7,4
+10533,Mateo Martínez,Recursos Humanos,Mérida,Junior,2024-06-18,2,3.7,2.6,3.9
+10534,Pablo Ramírez,Tecnología,Monterrey,Junior,2023-02-14,3.3,3.5,4.5,3.9
+10535,Iván Torres,Marketing,CDMX,Senior,2020-02-08,6.3,2.8,4.9,4.4
+10536,Jorge Hernández,Ventas,Mérida,Semi Senior,2023-08-19,2.8,3.4,3.7,4.6
+10537,Luis Hernández,Tecnología,Guadalajara,Senior,2017-02-18,9.3,3,4.7,2.8
+10538,Valeria López,Marketing,CDMX,Senior,2018-06-26,7.9,2.7,4.2,3.2
+10539,Iván Mendoza,Recursos Humanos,CDMX,Senior,2021-07-14,4.9,4.2,3.9,2.7
+10540,Diego Cruz,Finanzas,CDMX,Junior,2017-03-10,9.2,4.9,2.7,4.1
+10541,María Martínez,Finanzas,CDMX,Lead,2015-06-05,11,3.1,4.9,4.1
+10542,Andrés Hernández,Recursos Humanos,Mérida,Semi Senior,2017-03-29,9.2,4,3.6,4.3
+10543,Sofía Ortega,Operaciones,Querétaro,Semi Senior,2022-08-30,3.8,3.2,4.3,5
+10544,Diego Mendoza,Finanzas,Monterrey,Semi Senior,2021-09-04,4.7,4.9,3.6,4.1
+10545,Renata Ramírez,Tecnología,Guadalajara,Director,2020-11-21,5.5,4.4,3.6,4
+10546,Luis Cruz,Ventas,Mérida,Manager,2016-05-07,10.1,3.9,4.4,3.6
+10547,Iván Flores,Ventas,Tijuana,Semi Senior,2023-09-05,2.7,3.2,3.3,3.8
+10548,Mateo García,Operaciones,Tijuana,Director,2021-12-03,4.5,3.6,4.5,3.4
+10549,Luis Ortega,Recursos Humanos,CDMX,Manager,2015-04-11,11.1,2.6,4.5,4.3
+10550,Diego Ramírez,Operaciones,Tijuana,Director,2022-05-19,4,3.7,4.1,3.4
+10551,Elena Ortega,Operaciones,Querétaro,Senior,2018-05-16,8,4.1,2.7,3.6
+10552,Luis Torres,Tecnología,Guadalajara,Semi Senior,2016-09-19,9.7,4.8,4.5,4.1
+10553,Pablo González,Operaciones,Querétaro,Lead,2022-07-10,3.9,3.1,3.8,3.5
+10554,Pablo Mendoza,Finanzas,CDMX,Semi Senior,2015-10-06,10.7,3.8,3.9,4.2
+10555,Pablo Flores,Operaciones,Querétaro,Senior,2024-07-06,1.9,4.4,4.7,4.3
+10556,Sofía Rivera,Tecnología,CDMX,Junior,2020-01-23,6.4,4,3.3,4.1
+10557,Pablo Ramírez,Ventas,Mérida,Lead,2015-07-17,10.9,2.6,3,4.4
+10558,Carlos Cruz,Finanzas,CDMX,Semi Senior,2021-06-14,5,3.5,4.7,2.7
+10559,Carlos López,Recursos Humanos,CDMX,Manager,2017-10-09,8.6,3.6,3,4.4
+10560,Pablo Ramírez,Recursos Humanos,Mérida,Lead,2015-11-08,10.6,3.5,4.5,2.7
+10561,Ana Torres,Operaciones,Querétaro,Lead,2021-03-10,5.2,3.8,4.7,4.3
+10562,Camila Martínez,Recursos Humanos,Mérida,Manager,2024-06-04,2,2.8,4.2,3.8
+10563,María Martínez,Marketing,Guadalajara,Director,2015-06-14,11,4.4,2.9,3.8
+10564,Camila Cruz,Recursos Humanos,Mérida,Lead,2022-03-26,4.2,3,2.7,2.9
+10565,Andrés Ortega,Finanzas,CDMX,Semi Senior,2020-12-26,5.4,4.8,4.2,2.8
+10566,Sofía Mendoza,Marketing,Guadalajara,Director,2019-02-13,7.3,4.8,4.2,4
+10567,Ana García,Ventas,Tijuana,Manager,2016-06-29,9.9,4.7,5,4
+10568,Mateo Ortega,Ventas,Tijuana,Semi Senior,2024-03-07,2.2,2.7,4.6,3.6
+10569,Ana López,Operaciones,Querétaro,Senior,2015-08-13,10.8,5,3.2,2.7
+10570,Andrés Martínez,Marketing,CDMX,Junior,2024-09-14,1.7,3.6,2.7,4.3
+10571,Diego Pérez,Marketing,CDMX,Director,2022-10-25,3.6,3.2,3.5,4.1
+10572,Sofía Martínez,Ventas,Mérida,Lead,2017-05-04,9.1,4.4,4.7,3.9
+10573,Ana Hernández,Ventas,Mérida,Junior,2018-05-20,8,3.7,3.3,5
+10574,Renata Rivera,Marketing,CDMX,Manager,2021-04-28,5.1,3.8,3.6,2.8
+10575,Pablo Mendoza,Finanzas,CDMX,Semi Senior,2016-04-25,10.1,3.3,4.9,4.7
+10576,Elena González,Marketing,CDMX,Junior,2020-03-31,6.2,3.7,3.8,2.8
+10577,Elena Ortega,Ventas,Tijuana,Semi Senior,2024-11-24,1.5,3.8,3.9,4.3
+10578,Lucía González,Finanzas,Monterrey,Manager,2015-09-26,10.7,4.1,3,4
+10579,Lucía Pérez,Tecnología,Guadalajara,Lead,2016-02-18,10.3,4,4.3,4.2
+10580,Iván Cruz,Finanzas,Monterrey,Lead,2016-12-19,9.5,4.4,4.6,3.9
+10581,Sofía Martínez,Ventas,CDMX,Lead,2023-05-09,3.1,3.3,3.8,2.8
+10582,Renata Flores,Operaciones,Monterrey,Director,2022-06-02,4,3,4,3.1
+10583,Valeria González,Ventas,CDMX,Manager,2017-09-23,8.7,4.4,3.2,2.6
+10584,Carlos Cruz,Operaciones,Tijuana,Senior,2024-10-08,1.6,2.8,4.1,3.8
+10585,Mateo Ramírez,Ventas,CDMX,Senior,2020-04-25,6.1,2.7,3.1,3.3
+10586,Iván Flores,Recursos Humanos,Mérida,Director,2017-12-29,8.4,2.9,3.6,4.4
+10587,Carlos López,Tecnología,Guadalajara,Director,2022-01-31,4.3,4.6,2.8,3.7
+10588,Pablo Sánchez,Finanzas,CDMX,Senior,2019-07-30,6.8,3.1,3.2,3.3
+10589,Mateo López,Tecnología,Monterrey,Semi Senior,2024-07-12,1.9,3.5,3.3,3.6
+10590,Jorge Ramírez,Finanzas,Monterrey,Senior,2021-09-14,4.7,4,4.4,3.6
+10591,Jorge González,Recursos Humanos,Mérida,Manager,2017-03-22,9.2,3.8,4.2,3.2
+10592,Jorge Martínez,Ventas,Mérida,Junior,2018-09-29,7.7,3,4.5,4
+10593,Mateo Mendoza,Tecnología,Monterrey,Lead,2021-06-10,5,4.3,3.3,3.5
+10594,Elena Cruz,Ventas,Tijuana,Semi Senior,2024-08-07,1.8,4.8,3.7,3.9
+10595,Mateo García,Operaciones,Querétaro,Director,2015-05-31,11,4,2.9,2.6
+10596,Luis Torres,Finanzas,Monterrey,Junior,2018-10-25,7.6,4.4,2.8,4.7
+10597,Camila Hernández,Finanzas,CDMX,Semi Senior,2015-02-19,11.3,4.9,4.9,4.2
+10598,Valeria Cruz,Tecnología,Monterrey,Lead,2018-08-29,7.8,3.1,2.9,2.6
+10599,Iván García,Finanzas,CDMX,Manager,2023-06-24,2.9,4.2,4.6,3.1
